@@ -6,7 +6,10 @@
 
 ## Get it on Agensi — $14.99 (deal $12.74)
 
-**→ [SEO Fixer on Agensi](https://www.agensi.io/skills/seo-fixer-audit-ready-to-paste-fixes)**
+**→ [SEO Fixer on Agensi](https://www.agensi.io/r/MASBOY?to=/skills/seo-fixer-audit-ready-to-paste-fixes)**
+
+Links to Agensi on this page are affiliate links — if you join through them, I earn a commission on purchases for 6 months at no extra cost to you.
+
 
 One-time purchase. You get the full agent method (intake, audit interpretation, copy-improvement rules, schema safety rules, priority presentation) plus a zero-dependency Node generator that writes `report.md`, a copy-button `fixes.html`, and `audit.json`. This repo is a showcase with a real sample report — judge the output before you buy.
 
@@ -45,8 +48,8 @@ Deterministic — same page in, same audit out. Re-run after pasting the fixes a
 
 ## Build the page, then rank it
 
-- **[Landing Page Builder](https://www.agensi.io/skills/landing-page-builder-copy-design-in-one-file)** — category research, conversion copy and a de-slop design system generated as one self-contained HTML file. Fix its SEO with this skill.
-- **[Landing Page + SEO Bundle ($24.99)](https://www.agensi.io/bundles/landing-page-seo-bundle)** — both skills together, cheaper than buying separately.
+- **[Landing Page Builder](https://www.agensi.io/r/MASBOY?to=/skills/landing-page-builder-copy-design-in-one-file)** — category research, conversion copy and a de-slop design system generated as one self-contained HTML file. Fix its SEO with this skill.
+- **[Landing Page + SEO Bundle ($24.99)](https://www.agensi.io/r/MASBOY?to=/bundles/landing-page-seo-bundle)** — both skills together, cheaper than buying separately.
 
 ## License
 
