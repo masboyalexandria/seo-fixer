@@ -45,7 +45,7 @@ Deterministic — same page in, same audit out. Re-run after pasting the fixes a
 
 ## Build the page, then rank it
 
-- **[Landing Page Forge](https://www.agensi.io/skills/landing-page-forge-copy-design-in-one-file)** — category research, conversion copy and a de-slop design system generated as one self-contained HTML file. Fix its SEO with this skill.
+- **[Landing Page Builder](https://www.agensi.io/skills/landing-page-builder-copy-design-in-one-file)** — category research, conversion copy and a de-slop design system generated as one self-contained HTML file. Fix its SEO with this skill.
 - **[Landing Page + SEO Bundle ($24.99)](https://www.agensi.io/bundles/landing-page-seo-bundle)** — both skills together, cheaper than buying separately.
 
 ## License
